@@ -1,0 +1,128 @@
+[
+	{
+		"id": 1,
+		"item": "lamp",
+		"usefulness": 5,
+		"playfulness": 1,
+		"color": "yellow"
+	},
+	{
+		"id": 2,
+		"item": "tissue box",
+		"usefulness": 4,
+		"playfulness": 2,
+		"color": "blue"
+	},
+	{
+		"id": 3,
+		"item": "phone",
+		"usefulness": 5,
+		"playfulness": 3,
+		"color": "blue"
+	},
+	{
+		"id": 4,
+		"item": "laptop",
+		"usefulness": 5,
+		"playfulness": 3,
+		"color": "gray"
+	},
+	{
+		"id": 5,
+		"item": "water bottle",
+		"usefulness": 5,
+		"playfulness": 2,
+		"color": "white"
+	},
+	{
+		"id": 6,
+		"item": "monitor",
+		"usefulness": 4,
+		"playfulness": 1,
+		"color": "black"
+	},
+	{
+		"id": 7,
+		"item": "napkin",
+		"usefulness": 3,
+		"playfulness": 1,
+		"color": "brown"
+	},
+	{
+		"id": 8,
+		"item": "keyboard",
+		"usefulness": 3,
+		"playfulness": 3,
+		"color": "black"
+	},
+	{
+		"id": 9,
+		"item": "mouse",
+		"usefulness": 4,
+		"playfulness": 2,
+		"color": "black"
+	},
+	{
+		"id": 10,
+		"item": "headphones",
+		"usefulness": 4,
+		"playfulness": 2,
+		"color": "black"
+	},
+	{
+		"id": 11,
+		"item": "wallet",
+		"usefulness": 5,
+		"playfulness": 3,
+		"color": "black"
+	},
+	{
+		"id": 12,
+		"item": "keys",
+		"usefulness": 5,
+		"playfulness": 2,
+		"color": "gold"
+	},
+	{
+		"id": 13,
+		"item": "chips",
+		"usefulness": 2,
+		"playfulness": 4,
+		"color": "red"
+	},
+	{
+		"id": 14,
+		"item": "glass",
+		"usefulness": 4,
+		"playfulness": 2,
+		"color": "clear"
+	},
+	{
+		"id": 15,
+		"item": "rubik's cube",
+		"usefulness": 1,
+		"playfulness": 5,
+		"color": "rainbow"
+	},
+	{
+		"id": 16,
+		"item": "pen",
+		"usefulness": 4,
+		"playfulness": 3,
+		"color": "black"
+	},
+	{
+		"id": 17,
+		"item": "receipt",
+		"usefulness": 1,
+		"playfulness": 1,
+		"color": "white"
+	},
+	{
+		"id": 18,
+		"item": "cardboard scrap",
+		"usefulness": 3,
+		"playfulness": 4,
+		"color": "brown"
+	}
+]
